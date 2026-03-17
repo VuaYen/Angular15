@@ -1,0 +1,76 @@
+@import '../../../styles/colors';
+
+.container {
+  padding: 2rem 3rem;
+}
+
+.page-title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.toolbar {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.search-input {
+  flex: 1;
+  max-width: 400px;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background-color: $bgColorLight;
+  color: $white;
+  font-size: 0.95rem;
+  outline: none;
+
+  &::placeholder {
+    color: $lightGray;
+  }
+
+  &:focus {
+    border-color: $primaryColor;
+  }
+}
+
+.genres-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.2rem;
+}
+
+.genre-card {
+  display: block;
+  background-color: $bgColorLight;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.2s, background-color 0.2s;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+
+  &:hover {
+    transform: scale(1.03);
+    background-color: lighten($bgColorLight, 5%);
+  }
+
+  &-name {
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem;
+    color: $primaryColor;
+  }
+
+  &-count {
+    font-size: 0.9rem;
+    color: $lightGray;
+    margin: 0;
+  }
+}
+
+.no-results {
+  text-align: center;
+  color: $lightGray;
+  font-size: 1.1rem;
+  padding: 3rem 0;
+}

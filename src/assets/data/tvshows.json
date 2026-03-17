@@ -1,0 +1,92 @@
+{
+  "results": [
+    {
+      "id": 90001,
+      "title": "Dark Horizons",
+      "overview": "A detective in a futuristic city must solve a series of impossible crimes linked to a powerful AI network that controls all aspects of daily life.",
+      "poster_path": "buPFnHZ3xQy6vZEHxbHgL1Pc6CR.jpg",
+      "backdrop_path": "u6YE4rlEWOiYoqhPJuNvt5GHxgu.jpg",
+      "vote_average": 8.5,
+      "vote_count": 1240,
+      "release_date": "2025-09-15",
+      "genre_ids": [878, 80, 18]
+    },
+    {
+      "id": 90002,
+      "title": "Kingdom of Shadows",
+      "overview": "In a medieval kingdom torn by war, an unlikely group of heroes must journey across dangerous lands to stop an ancient evil from awakening.",
+      "poster_path": "fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+      "backdrop_path": "lNYympQM5O6QSInusbyG9eJDIe4.jpg",
+      "vote_average": 8.2,
+      "vote_count": 980,
+      "release_date": "2025-03-10",
+      "genre_ids": [14, 28, 18]
+    },
+    {
+      "id": 90003,
+      "title": "Laugh Track",
+      "overview": "A struggling stand-up comedian accidentally becomes the host of a late-night show and must navigate the cutthroat world of entertainment.",
+      "poster_path": "rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
+      "backdrop_path": "drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
+      "vote_average": 7.9,
+      "vote_count": 756,
+      "release_date": "2025-06-22",
+      "genre_ids": [35, 18]
+    },
+    {
+      "id": 90004,
+      "title": "The Last Witness",
+      "overview": "After witnessing a crime that powerful people want buried, a journalist goes on the run across Europe while trying to expose the truth.",
+      "poster_path": "84vAcFwxoObBuMWANWQXCg0Umg8.jpg",
+      "backdrop_path": "yJi6g0CnsqANLNuVaRX28tZxeHX.jpg",
+      "vote_average": 8.1,
+      "vote_count": 1100,
+      "release_date": "2025-01-05",
+      "genre_ids": [53, 9648, 18]
+    },
+    {
+      "id": 90005,
+      "title": "Starbound Academy",
+      "overview": "A group of young cadets at an interstellar academy face challenges both academic and cosmic as they prepare to become the next generation of space explorers.",
+      "poster_path": "xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+      "backdrop_path": "2RrLuIfIzGWWIH8IAEo6o0IYHmx.jpg",
+      "vote_average": 7.6,
+      "vote_count": 640,
+      "release_date": "2025-11-01",
+      "genre_ids": [878, 12, 16]
+    },
+    {
+      "id": 90006,
+      "title": "Blood & Honor",
+      "overview": "A crime family saga spanning three decades, following the rise and fall of a powerful dynasty in a sprawling metropolis.",
+      "poster_path": "iE3P4LFSJCBX5PRWxbPs7DQh7yI.jpg",
+      "backdrop_path": "rakS8RAhKOMIplBi4RbluQg4Xqn.jpg",
+      "vote_average": 8.8,
+      "vote_count": 2100,
+      "release_date": "2024-10-20",
+      "genre_ids": [80, 18, 53]
+    },
+    {
+      "id": 90007,
+      "title": "Haunted Halls",
+      "overview": "A family moves into a grand Victorian house only to discover its dark history and the restless spirits that refuse to leave.",
+      "poster_path": "fqAGFN2K2kDL0EHxvJaXzaMUkkt.jpg",
+      "backdrop_path": "nTbO6UF944b0VZrgypMK5rFYRSW.jpg",
+      "vote_average": 7.3,
+      "vote_count": 520,
+      "release_date": "2025-10-31",
+      "genre_ids": [27, 9648, 18]
+    },
+    {
+      "id": 90008,
+      "title": "Wild Hearts",
+      "overview": "A veterinarian in the African savanna forms unexpected bonds with the local community while fighting to protect endangered wildlife from poachers.",
+      "poster_path": "vOhW7Lbt4kZAqe0vJhVC4Ced9x2.jpg",
+      "backdrop_path": "8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "vote_average": 8.0,
+      "vote_count": 890,
+      "release_date": "2025-04-18",
+      "genre_ids": [18, 12]
+    }
+  ]
+}

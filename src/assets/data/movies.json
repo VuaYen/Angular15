@@ -1,0 +1,384 @@
+{
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "u6YE4rlEWOiYoqhPJuNvt5GHxgu.jpg",
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "id": 1290821,
+      "original_language": "en",
+      "original_title": "Shelter",
+      "overview": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past.",
+      "popularity": 298.5287,
+      "poster_path": "/buPFnHZ3xQy6vZEHxbHgL1Pc6CR.jpg",
+      "release_date": "2026-01-28",
+      "title": "Shelter",
+      "video": false,
+      "vote_average": 6.596,
+      "vote_count": 307
+    },
+    {
+      "adult": false,
+      "backdrop_path": "2RrLuIfIzGWWIH8IAEo6o0IYHmx.jpg",
+      "genre_ids": [
+        16,
+        10751,
+        878,
+        35
+      ],
+      "id": 1327819,
+      "original_language": "en",
+      "original_title": "Hoppers",
+      "overview": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+      "popularity": 148.4862,
+      "poster_path": "/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+      "release_date": "2026-03-04",
+      "title": "Hoppers",
+      "video": false,
+      "vote_average": 7.718,
+      "vote_count": 195
+    },
+    {
+      "adult": false,
+      "backdrop_path": "drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
+      "genre_ids": [
+        878,
+        28,
+        35
+      ],
+      "id": 1119449,
+      "original_language": "en",
+      "original_title": "Good Luck, Have Fun, Don't Die",
+      "overview": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
+      "popularity": 102.3336,
+      "poster_path": "/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
+      "release_date": "2026-02-13",
+      "title": "Good Luck, Have Fun, Don't Die",
+      "video": false,
+      "vote_average": 6.991,
+      "vote_count": 161
+    },
+    {
+      "adult": false,
+      "backdrop_path": "yJi6g0CnsqANLNuVaRX28tZxeHX.jpg",
+      "genre_ids": [
+        27,
+        9648
+      ],
+      "id": 1193501,
+      "original_language": "en",
+      "original_title": "Whistle",
+      "overview": "A misfit group of unwitting high school students stumble upon a cursed object, an ancient Aztec Death Whistle. They discover that blowing the whistle and the terrifying sound it emits will summon their future deaths to hunt them down.",
+      "popularity": 108.8578,
+      "poster_path": "/84vAcFwxoObBuMWANWQXCg0Umg8.jpg",
+      "release_date": "2026-01-20",
+      "title": "Whistle",
+      "video": false,
+      "vote_average": 6.106,
+      "vote_count": 151
+    },
+    {
+      "adult": false,
+      "backdrop_path": "8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "genre_ids": [
+        878,
+        12,
+        9648
+      ],
+      "id": 687163,
+      "original_language": "en",
+      "original_title": "Project Hail Mary",
+      "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction… but an unexpected friendship means he may not have to do it alone.",
+      "popularity": 100.5315,
+      "poster_path": "/vOhW7Lbt4kZAqe0vJhVC4Ced9x2.jpg",
+      "release_date": "2026-03-19",
+      "title": "Project Hail Mary",
+      "video": false,
+      "vote_average": 8.7,
+      "vote_count": 43
+    },
+    {
+      "adult": false,
+      "backdrop_path": "lNYympQM5O6QSInusbyG9eJDIe4.jpg",
+      "genre_ids": [
+        16,
+        28,
+        14
+      ],
+      "id": 1311031,
+      "original_language": "ja",
+      "original_title": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
+      "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
+      "popularity": 88.2849,
+      "poster_path": "/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+      "release_date": "2025-07-18",
+      "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "video": false,
+      "vote_average": 7.7,
+      "vote_count": 762
+    },
+    {
+      "adult": false,
+      "backdrop_path": "nTbO6UF944b0VZrgypMK5rFYRSW.jpg",
+      "genre_ids": [
+        9648,
+        18,
+        27
+      ],
+      "id": 680493,
+      "original_language": "en",
+      "original_title": "Return to Silent Hill",
+      "overview": "When James receives a mysterious letter from his lost love Mary, he is drawn to Silent Hill—a once-familiar town now consumed by darkness. As he searches for her, James faces monstrous creatures and unravels a terrifying truth that will push him to the edge of his sanity.",
+      "popularity": 82.9107,
+      "poster_path": "/fqAGFN2K2kDL0EHxvJaXzaMUkkt.jpg",
+      "release_date": "2026-01-21",
+      "title": "Return to Silent Hill",
+      "video": false,
+      "vote_average": 5.0,
+      "vote_count": 270
+    },
+    {
+      "adult": false,
+      "backdrop_path": "rakS8RAhKOMIplBi4RbluQg4Xqn.jpg",
+      "genre_ids": [
+        27,
+        18,
+        878,
+        53
+      ],
+      "id": 1284460,
+      "original_language": "fr",
+      "original_title": "Alpha",
+      "overview": "Alpha, a troubled 13-year-old lives with her single mom. Their world collapses the day she returns from school with a tattoo on her arm.",
+      "popularity": 85.4253,
+      "poster_path": "/iE3P4LFSJCBX5PRWxbPs7DQh7yI.jpg",
+      "release_date": "2025-08-20",
+      "title": "Alpha",
+      "video": false,
+      "vote_average": 6.401,
+      "vote_count": 96
+    },
+    {
+      "adult": false,
+      "backdrop_path": "hz7TdCrpLLt2Dz7S3PS2HG9rpAO.jpg",
+      "genre_ids": [
+        27,
+        9648,
+        80
+      ],
+      "id": 1159559,
+      "original_language": "en",
+      "original_title": "Scream 7",
+      "overview": "When a new Ghostface killer emerges in the quiet town where Sidney Prescott has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, Sidney must face the horrors of her past to put an end to the bloodshed once and for all.",
+      "popularity": 77.3621,
+      "poster_path": "/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg",
+      "release_date": "2026-02-25",
+      "title": "Scream 7",
+      "video": false,
+      "vote_average": 6.0,
+      "vote_count": 320
+    },
+    {
+      "adult": false,
+      "backdrop_path": "yHlVD4zBJ2MMevQo2uVb8m8LWOm.jpg",
+      "genre_ids": [
+        27,
+        878,
+        35
+      ],
+      "id": 696393,
+      "original_language": "en",
+      "original_title": "Cold Storage",
+      "overview": "When a mutating, highly contagious fungus escapes a sealed facility, two employees – joined by a grizzled bioterror operative – must survive the wildest night shift ever to save humanity from extinction.",
+      "popularity": 63.1731,
+      "poster_path": "/3HA2iiq982e01EKXJvPFyfMADVM.jpg",
+      "release_date": "2026-01-22",
+      "title": "Cold Storage",
+      "video": false,
+      "vote_average": 6.685,
+      "vote_count": 197
+    },
+    {
+      "adult": false,
+      "backdrop_path": "3iMoYSbI72Nwsvi7uSpqReLJVa6.jpg",
+      "genre_ids": [
+        18,
+        53
+      ],
+      "id": 1317288,
+      "original_language": "en",
+      "original_title": "Marty Supreme",
+      "overview": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
+      "popularity": 72.8121,
+      "poster_path": "/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
+      "release_date": "2025-12-19",
+      "title": "Marty Supreme",
+      "video": false,
+      "vote_average": 7.5,
+      "vote_count": 1332
+    },
+    {
+      "adult": false,
+      "backdrop_path": "52AkwEfQiJl2HuTPMZ2yC5Bdr9I.jpg",
+      "genre_ids": [
+        80,
+        53
+      ],
+      "id": 1171145,
+      "original_language": "en",
+      "original_title": "Crime 101",
+      "overview": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher.",
+      "popularity": 104.6717,
+      "poster_path": "/heMdO64ys1hR896YE2jvTv8JlBX.jpg",
+      "release_date": "2026-02-11",
+      "title": "Crime 101",
+      "video": false,
+      "vote_average": 7.1,
+      "vote_count": 174
+    },
+    {
+      "adult": false,
+      "backdrop_path": "oN4TQ1TxchynXlFiXFBL3NHLT54.jpg",
+      "genre_ids": [
+        16,
+        10751,
+        18
+      ],
+      "id": 1167307,
+      "original_language": "en",
+      "original_title": "David",
+      "overview": "From the songs of his mother’s heart to the whispers of a faithful God, David’s story begins in quiet devotion. When the giant Goliath rises to terrorize a nation, a young shepherd armed with only a sling, a few stones, and unshakable faith steps forward. Pursued by power and driven by purpose, his journey tests the limits of loyalty, love, and courage—culminating in a battle not just for a crown, but for the soul of a kingdom.",
+      "popularity": 62.9864,
+      "poster_path": "/7lFG1WrCwAxBfyGK8ahlBVzXno7.jpg",
+      "release_date": "2025-12-14",
+      "title": "David",
+      "video": false,
+      "vote_average": 8.1,
+      "vote_count": 107
+    },
+    {
+      "adult": false,
+      "backdrop_path": "swxhEJsAWms6X1fDZ4HdbvYBSf9.jpg",
+      "genre_ids": [
+        12,
+        35,
+        27
+      ],
+      "id": 1234731,
+      "original_language": "en",
+      "original_title": "Anaconda",
+      "overview": "A group of friends facing mid-life crises head to the rainforest with the intention of remaking their favorite movie from their youth, only to find themselves in a fight for their lives against natural disasters, giant snakes and violent criminals.",
+      "popularity": 57.9358,
+      "poster_path": "/qxMv3HwAB3XPuwNLMhVRg795Ktp.jpg",
+      "release_date": "2025-12-24",
+      "title": "Anaconda",
+      "video": false,
+      "vote_average": 5.835,
+      "vote_count": 789
+    },
+    {
+      "adult": false,
+      "backdrop_path": "5rxEnsgriw8z065q51lrvPKYmCL.jpg",
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 1367642,
+      "original_language": "en",
+      "original_title": "Reminders of Him",
+      "overview": "When Diem's custodial grandparents adamantly refuse Kenna's attempts to see her daughter, Kenna discovers unexpected compassion, and then something truer and deeper, with former NFL player and local bar owner Ledger. As their secret romance develops, so do the dangers for both of them, leading Kenna toward heartbreak and, ultimately, the hope for a second chance.",
+      "popularity": 55.1298,
+      "poster_path": "/7L6rceYgzQ0NeHD7PRDNrRoQ291.jpg",
+      "release_date": "2026-03-11",
+      "title": "Reminders of Him",
+      "video": false,
+      "vote_average": 7.6,
+      "vote_count": 34
+    },
+    {
+      "adult": false,
+      "backdrop_path": "1qwhYqg7YEZajh3Q4biqbuQoDq8.jpg",
+      "genre_ids": [
+        16,
+        35,
+        10751
+      ],
+      "id": 1297842,
+      "original_language": "en",
+      "original_title": "GOAT",
+      "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
+      "popularity": 50.006,
+      "poster_path": "/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+      "release_date": "2026-02-11",
+      "title": "GOAT",
+      "video": false,
+      "vote_average": 7.6,
+      "vote_count": 110
+    },
+    {
+      "adult": false,
+      "backdrop_path": "vOV4Qy3g791OTzEndiSGoJwuI2M.jpg",
+      "genre_ids": [
+        53,
+        28,
+        12,
+        18,
+        14
+      ],
+      "id": 1401778,
+      "original_language": "en",
+      "original_title": "Turbulence",
+      "overview": "Young married couple Zach and Emmy decide to take a hot air balloon trip across the Italian Dolomites to rekindle their relationship. When they and pilot Harry are joined by a third passenger, Julia, events unfold in ways they could never imagine five thousand meters in the air.",
+      "popularity": 49.8527,
+      "poster_path": "/jRuiKL4S9UpLma2ZlM47xIu2gbe.jpg",
+      "release_date": "2025-11-26",
+      "title": "Turbulence",
+      "video": false,
+      "vote_average": 5.854,
+      "vote_count": 65
+    },
+    {
+      "adult": false,
+      "backdrop_path": "5hH7QiEPOiz7aGa4eJce74kZkO1.jpg",
+      "genre_ids": [
+        878,
+        27,
+        14
+      ],
+      "id": 1159831,
+      "original_language": "en",
+      "original_title": "The Bride!",
+      "overview": "A lonely Frankenstein travels to 1930s Chicago to ask groundbreaking scientist Dr. Euphronious to create a companion for him. The two revive a murdered young woman and The Bride is born. But what ensues is beyond what either of them imagined.",
+      "popularity": 43.5131,
+      "poster_path": "/lV8YHwGkYZsm6EfIqnhaSz2avKt.jpg",
+      "release_date": "2026-03-04",
+      "title": "The Bride!",
+      "video": false,
+      "vote_average": 6.274,
+      "vote_count": 166
+    },
+    {
+      "adult": false,
+      "backdrop_path": "6AYl4PU29o2WXUPZzAo56GVQs5r.jpg",
+      "genre_ids": [
+        53,
+        18,
+        9648
+      ],
+      "id": 1381027,
+      "original_language": "en",
+      "original_title": "The Good Boy",
+      "overview": "Tommy, a volatile 19-year-old, revels in drugs, parties and violence. After getting separated from his friends on a drunken bender, he is abducted by a shadowy figure. He wakes to find himself imprisoned in the basement of a remote Yorkshire house, inhabited by a very strange family. But what unfolds is not what he could possibly expect.",
+      "popularity": 42.987,
+      "poster_path": "/wWMLpfTmPV3dW4fYF5YJ04j0N4N.jpg",
+      "release_date": "2026-03-06",
+      "title": "The Good Boy",
+      "video": false,
+      "vote_average": 7.8,
+      "vote_count": 28
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<div class="container">
+  <h1 class="page-title">Genres</h1>
+
+  <div class="toolbar">
+    <input type="text" class="search-input" placeholder="Search genres..." [(ngModel)]="searchText" (ngModelChange)="applyFilter()" />
+  </div>
+
+  <div class="genres-grid">
+    <a class="genre-card" *ngFor="let genre of filteredGenres" [routerLink]="['/movies/genres', genre.id]">
+      <h3 class="genre-card-name">{{ genre.name }}</h3>
+      <p class="genre-card-count">{{ getCount(genre.id) }} movies</p>
+    </a>
+  </div>
+
+  <div class="no-results" *ngIf="filteredGenres.length === 0">No genres found.</div>
+</div>

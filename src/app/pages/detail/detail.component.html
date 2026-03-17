@@ -1,0 +1,62 @@
+<div class="detail" *ngIf="item">
+  <div class="detail-backdrop">
+    <img [src]="'assets/images/backdrops/' + item.backdrop_path" [alt]="item.title" />
+    <div class="detail-backdrop-overlay"></div>
+  </div>
+
+  <div class="detail-content">
+    <button class="back-btn" (click)="goBack()">Back</button>
+
+    <div class="detail-layout">
+      <div class="detail-poster">
+        <img [src]="'assets/images/posters/' + item.poster_path" [alt]="item.title" />
+      </div>
+
+      <div class="detail-info">
+        <h1 class="detail-title">{{ item.title }}</h1>
+
+        <div class="detail-meta">
+          <span class="detail-rating">
+            <span class="star">star</span>
+            {{ item.vote_average | number:'1.1-1' }}
+          </span>
+          <span class="detail-votes">{{ item.vote_count }} votes</span>
+          <span class="detail-date">{{ item.release_date | date:'mediumDate' }}</span>
+          <span class="detail-type" *ngIf="type === 'tvshow'">TV Show</span>
+          <span class="detail-type" *ngIf="type === 'movie'">Movie</span>
+        </div>
+
+        <div class="detail-genres">
+          <span class="genre-tag" *ngFor="let name of getGenreNames(item.genre_ids)">{{ name }}</span>
+        </div>
+
+        <div class="detail-section">
+          <h3>Overview</h3>
+          <p class="detail-overview">{{ item.overview }}</p>
+        </div>
+
+        <div class="detail-section">
+          <h3>Details</h3>
+          <div class="detail-grid">
+            <div class="detail-field">
+              <span class="label">Original Title</span>
+              <span class="value">{{ item.original_title }}</span>
+            </div>
+            <div class="detail-field">
+              <span class="label">Language</span>
+              <span class="value">{{ item.original_language | uppercase }}</span>
+            </div>
+            <div class="detail-field">
+              <span class="label">Popularity</span>
+              <span class="value">{{ item.popularity | number:'1.1-1' }}</span>
+            </div>
+            <div class="detail-field">
+              <span class="label">Release Date</span>
+              <span class="value">{{ item.release_date | date:'longDate' }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

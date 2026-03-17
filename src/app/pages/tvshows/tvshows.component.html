@@ -1,0 +1,36 @@
+<div class="container">
+  <h1 class="page-title">TV Shows</h1>
+
+  <div class="toolbar">
+    <input type="text" class="search-input" placeholder="Search TV shows..." [(ngModel)]="searchText" (ngModelChange)="applyFilters()" />
+    <select class="genre-select" [(ngModel)]="selectedGenreId" (ngModelChange)="applyFilters()">
+      <option [ngValue]="null">All Genres</option>
+      <option *ngFor="let genre of genres" [ngValue]="genre.id">{{ genre.name }}</option>
+    </select>
+  </div>
+
+  <div class="movies-grid">
+    <a class="movie-card" *ngFor="let show of pagedShows" [routerLink]="['/tvshow', show.id]">
+      <div class="movie-card-poster">
+        <img [src]="'assets/images/posters/' + show.poster_path" [alt]="show.title" />
+        <div class="movie-card-rating">
+          <span class="app-icon">star</span>
+          <span>{{ show.vote_average | number:'1.1-1' }}</span>
+        </div>
+      </div>
+      <div class="movie-card-info">
+        <h3 class="movie-card-title">{{ show.title }}</h3>
+        <p class="movie-card-genre">{{ getGenreNames(show.genre_ids) }}</p>
+        <p class="movie-card-date">{{ show.release_date | date:'mediumDate' }}</p>
+      </div>
+    </a>
+  </div>
+
+  <div class="no-results" *ngIf="filteredShows.length === 0">No TV shows found.</div>
+
+  <div class="pagination" *ngIf="totalPages > 1">
+    <button class="page-btn" (click)="goToPage(currentPage - 1)" [disabled]="currentPage === 1">Prev</button>
+    <button class="page-btn" *ngFor="let p of pages" [class.active]="p === currentPage" (click)="goToPage(p)">{{ p }}</button>
+    <button class="page-btn" (click)="goToPage(currentPage + 1)" [disabled]="currentPage === totalPages">Next</button>
+  </div>
+</div>

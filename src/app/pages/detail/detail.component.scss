@@ -1,0 +1,195 @@
+@import '../../../styles/colors';
+
+.detail {
+  position: relative;
+  min-height: calc(100vh - 65px);
+}
+
+.detail-backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba($bgColor, 0.6) 0%,
+      rgba($bgColor, 0.9) 70%,
+      rgba($bgColor, 1) 100%
+    );
+  }
+}
+
+.detail-content {
+  position: relative;
+  z-index: 1;
+  padding: 2rem 3rem;
+}
+
+.back-btn {
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(0, 0, 0, 0.5);
+  color: $white;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+
+  &:hover {
+    border-color: $primaryColor;
+    color: $primaryColor;
+  }
+}
+
+.detail-layout {
+  display: flex;
+  gap: 2.5rem;
+  align-items: flex-start;
+}
+
+.detail-poster {
+  flex-shrink: 0;
+
+  img {
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  }
+}
+
+.detail-info {
+  flex: 1;
+}
+
+.detail-title {
+  font-size: 2.4rem;
+  margin: 0 0 1rem;
+}
+
+.detail-meta {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: $lightGray;
+}
+
+.detail-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: $white;
+  font-weight: bold;
+
+  .star {
+    color: #d4af37;
+    font-size: 18px;
+  }
+}
+
+.detail-type {
+  background-color: $primaryColor;
+  color: #000;
+  padding: 2px 10px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.detail-genres {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.genre-tag {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: $lightGray;
+}
+
+.detail-section {
+  margin-bottom: 1.5rem;
+
+  h3 {
+    font-size: 1.2rem;
+    margin: 0 0 0.6rem;
+    color: $primaryColor;
+  }
+}
+
+.detail-overview {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: $lightGray;
+  margin: 0;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.detail-field {
+  .label {
+    display: block;
+    font-size: 0.8rem;
+    color: $lightGray;
+    margin-bottom: 0.2rem;
+  }
+
+  .value {
+    font-size: 0.95rem;
+    color: $white;
+  }
+}
+
+@media (max-width: 768px) {
+  .detail-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .detail-poster img {
+    width: 200px;
+  }
+
+  .detail-title {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .detail-meta {
+    justify-content: center;
+  }
+
+  .detail-genres {
+    justify-content: center;
+  }
+
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
